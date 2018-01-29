@@ -1,13 +1,13 @@
 ## Users
-| Column Name  | Data Type |
-| ------------- | ------------- |
+| Column Name  | Data Type |   Notes |
+| ------------- | ------------- |------------- |
 | id  | integer  |
 | username  | string  |
 | password_digest | string |
 | session_token | string |
 | name  | string  |
-| photo | string |
-| bio | text|
+| photo | string | optional
+| bio | text| optional
 | lat | float |
 | lon| float|
 
@@ -16,7 +16,7 @@
 | ------------- | ------------- | 
 | id  | integer  |
 | name  | string  |
-| photo | string |
+| photo | string |optional
 | bio | text|
 | lat  | int  |
 | lon  | int  |
@@ -33,7 +33,7 @@
 | ------------- | ------------- |  ------------- |
 | id  | integer  |
 | event_name | string  |
-| photo | string |
+| photo | string |optional
 | description | text| 
 | group_id  | integer | foreign key |
 | user_id | integer | foreign key |
