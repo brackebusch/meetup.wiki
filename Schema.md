@@ -1,5 +1,3 @@
-## Schema
-
 ## Users
 | Column Name  | Data Type |
 | ------------- | ------------- |
