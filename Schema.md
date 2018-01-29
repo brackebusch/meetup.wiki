@@ -22,29 +22,29 @@
 | lon  | int  |
 
 ## Group Members
-| Column Name  | Data Type | 
-| ------------- | ------------- | 
+| Column Name  | Data Type |   Notes |
+| ------------- | ------------- |  ------------- |
 | id  | integer |
-| group_id  | integer |
-| user_id | integer |
+| group_id  | integer |foreign key
+| user_id | integer |foreign key
 
 ## Events
-| Column Name  | Data Type |  
-| ------------- | ------------- | 
+| Column Name  | Data Type |    Notes |
+| ------------- | ------------- |  ------------- |
 | id  | integer  |
 | event_name | string  |
 | photo | string |
 | description | text| 
-| group_id  | integer | event belongs to this group |
-| user_id | integer | event creator/host |
+| group_id  | integer | foreign key |
+| user_id | integer | foreign key |
 | start_time  | timestamp |
 
 ## Event Atendees
-| Column Name  | Data Type | 
-| ------------- | ------------- |
+| Column Name  | Data Type |   Notes |
+| ------------- | ------------- | ------------- |
 | id  | integer  |
-| event_id  | integer  |
-| user_id  | integer |
+| event_id  | integer  |foreign key
+| user_id  | integer |foreign key
 
 ## Interests
 | Column Name  | Data Type |  
@@ -53,15 +53,15 @@
 | name  | string  |
 
 ## User Interests
-| Column Name  | Data Type | 
-| ------------- | ------------- | 
+| Column Name  | Data Type |   Notes |
+| ------------- | ------------- |  ------------- |
 | id  | integer  |
-| user_id  | integer  |
-| interest_id  | integer  |
+| user_id  | integer  |foreign key
+| interest_id  | integer  |foreign key
 
 ## Group Interests
-| Column Name  | Data Type |  
-| ------------- | ------------- | 
+| Column Name  | Data Type |  Notes |
+| ------------- | ------------- | ------------- |
 | id  | integer  |
-| group_id  | integer  |
-| interest_id  | integer  |
+| group_id  | integer  | foreign key
+| interest_id  | integer  | foreign key
