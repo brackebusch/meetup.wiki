@@ -7,3 +7,4 @@ Welcome to the meetup wiki!
 * [Routes](https://github.com/brackebusch/meetup/wiki/Routes)
 * [Sample State](https://github.com/brackebusch/meetup/wiki/Sample-State)
 * [Component Hierarchy](https://github.com/brackebusch/meetup/wiki/Component-Hierarchy)
+* [Wireframes](https://github.com/brackebusch/meetup/wiki/Wireframes)
