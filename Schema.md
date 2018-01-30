@@ -6,7 +6,7 @@
 | password_digest | string |
 | session_token | string |
 | name  | string  |
-| photo | string | optional
+| image_url | string | optional
 | bio | text| optional
 | lat | float |
 | lon| float|
@@ -16,10 +16,10 @@
 | ------------- | ------------- | 
 | id  | integer  |
 | name  | string  |
-| photo | string |optional
+| image_url | string |optional
 | bio | text|
-| lat  | int  |
-| lon  | int  |
+| lat  | float  |
+| lon  | float  |
 
 ## Group Members
 | Column Name  | Data Type |   Notes |
@@ -32,8 +32,8 @@
 | Column Name  | Data Type |    Notes |
 | ------------- | ------------- |  ------------- |
 | id  | integer  |
-| event_name | string  |
-| photo | string |optional
+| name | string  |
+| image_url | string |optional
 | description | text| 
 | group_id  | integer | foreign key |
 | user_id | integer | foreign key |
