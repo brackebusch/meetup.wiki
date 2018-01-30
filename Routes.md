@@ -1,8 +1,7 @@
 # Backend
 ## Users
 * POST - /api/users (sign up)
-* PATCH (*bonus:* edit user profile)
-* DELETE (*bonus:* remove user profile)
+* PATCH /api/users/id (edit user profile)
 ## Session
 * POST - /api/session (login)
 * DELETE - /api/session (logout)
@@ -23,10 +22,6 @@
 * /  (landing page)
 * /login
 * /signup
+* /groups/id (group page with React Modal for new and edit)
+* /events/id (event page React Modal for new and edit)
 * /users/id (*bonus:* user profile)
-* /groups/id (group page)
-* /groups/id/edit (edit group)
-* /groups/new (create group)
-* /events/id (event page)
-* /events/id/edit (edit event)
-* /events/new (create event)
