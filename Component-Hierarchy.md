@@ -1,7 +1,18 @@
-## React Component Hierarchy
+# React Component Hierarchy
+
+## Components:
+* Root
+* * Navbar & Footer (access to _session_ and _user_)
+* * Main Page (access to _group_, _event_, _user_)
+* * * Group Show (access to _group_ and _event_)
+* * * Event Show (access to _group_ and _event_)
+* * * Calendar (access to _group_ and _event_)
+
+
 
 
 ***
+# Pages
 ### NavBar --Displayed on all pages
 * Logo link to home
 * Session buttons (login/signup || create meetup/profile pick with drop-down for -> settings, logout)
