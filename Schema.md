@@ -2,10 +2,10 @@
 | Column Name  | Data Type |   Notes |
 | ------------- | ------------- |------------- |
 | id  | integer  |
-| username  | string  |
+| name  | string  |
+| email | string |
 | password_digest | string |
 | session_token | string |
-| name  | string  |
 | image_url | string | optional
 | bio | text| optional
 | lat | float |
