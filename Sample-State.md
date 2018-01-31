@@ -1,3 +1,4 @@
+```
 {
   session {
     id: "7",
@@ -60,3 +61,4 @@
     login: ["Invalid credentials (username/password)"]
   }
 }
+```
