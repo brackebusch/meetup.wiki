@@ -1,5 +1,6 @@
 Welcome to the meetup wiki!
 
+This is for the Meetup website [clone](http://brackebusch-meetup.herokuapp.com/#/)
 # **Meetup Design Documents**
 
 * [MVP List](https://github.com/brackebusch/meetup/wiki/MVP-List)
